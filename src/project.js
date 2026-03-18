@@ -55,4 +55,8 @@ export default class Project {
     this.removeTodo(todo.getTitle());
     return false;
   }
+
+  getAllProjects() {
+    return this.todos
+  }
 }
